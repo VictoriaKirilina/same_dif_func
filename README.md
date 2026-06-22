@@ -1,0 +1,1 @@
+# same_dif_func
